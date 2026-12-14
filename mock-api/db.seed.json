@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Dilnaz",
+      "email": "admin@taskflow.kz",
+      "password": "admin123",
+      "role": "Project Manager"
+    },
+    {
+      "id": 2,
+      "name": "Aruzhan",
+      "email": "dev@taskflow.kz",
+      "password": "dev123",
+      "role": "Frontend Developer"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design the database schema",
+      "description": "Collections for users, projects and tasks",
+      "status": "done",
+      "priority": "high",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Set up the project structure",
+      "description": "Feature-based folders, ESLint, Vite",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2026-12-02T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Implement login page",
+      "description": "Form, validation, error message",
+      "status": "done",
+      "priority": "high",
+      "createdAt": "2026-12-03T08:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Build the dashboard",
+      "description": "Stat cards and two charts",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2026-12-05T11:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Add notifications",
+      "description": "Notify the user when tasks change",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2026-12-06T14:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Write the README",
+      "description": "Installation and run instructions",
+      "status": "todo",
+      "priority": "low",
+      "createdAt": "2026-12-08T09:45:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Prepare the architecture diagram",
+      "description": "Layers, features and data flow",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Write the technical report",
+      "description": "5-7 pages: patterns, issues, comparison",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2026-12-10T12:00:00.000Z"
+    }
+  ]
+}
